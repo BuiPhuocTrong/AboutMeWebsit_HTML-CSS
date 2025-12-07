@@ -1,0 +1,132 @@
+.logo-container {
+    position: fixed;
+    top: 5px;
+    left: 5px;
+    width: 45px; /* Điều chỉnh kích thước logo */
+    height: auto;
+    z-index: 9999; /* Đảm bảo logo luôn hiển thị trên cùng */
+}
+
+.logo-container img {
+    width: 100%;
+    height: auto;
+}
+
+.body {
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+.navbar {
+    background-color: black !important;
+    padding: 5px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 18px;
+    padding-left: 10px;
+    font-weight: bold;
+}
+
+.navbar-brand i {
+    margin-right: 8px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: bold;
+    padding: 10px 15px;
+    text-transform: uppercase;
+}
+
+.navbar-nav .nav-link i {
+    margin-right: 5px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #d4af37 !important;
+}
+
+.navbar-nav .active {
+    background-color: #d4af37;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: white !important;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Đảm bảo card có chiều cao đồng đều */
+.card {
+    position: relative;
+    width: 100%;
+    height: 100%; /* Thêm để giữ chiều cao đồng đều */
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column; /* Xếp nội dung theo chiều dọc */
+}
+
+/* Đảm bảo ảnh phủ hết card nhưng không méo */
+.card-img-top {
+    width: 100%;
+    height: 600px; /* Điều chỉnh chiều cao ảnh */
+    object-fit: cover; /* Giữ tỉ lệ ảnh mà không méo */
+}
+
+/* Điều chỉnh khoảng cách giữa các hàng */
+.row {
+    margin-bottom: 20px; /* Giữ khoảng cách giữa các hàng */
+}
+
+/* Đảm bảo các cột có cùng kích thước */
+.col-md-4, .col-6 {
+    display: flex;
+}
+
+/* Căn giữa nội dung */
+.content {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: white;
+    width: 90%;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+/* Điều chỉnh overlay làm tối ảnh nhẹ */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.footer {
+    background-color: black;
+    color: #d4af37; /* Màu vàng */
+    text-align: center;
+    padding: 15px 0;
+    font-weight: bold;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+
+.text-center span{
+    color: #8a6c0c;
+}
